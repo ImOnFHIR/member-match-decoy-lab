@@ -18,7 +18,7 @@ Maintainer-private context (plans, dates, budgets) lives in the maintainer's own
 
 ## Working with the maintainer
 - The maintainer works by voice. Keep messages short and phone-readable, and end with numbered yes/no questions. Never ask them to type a path or long text.
-- For anything larger than a small fix, propose the next task and wait for a yes.
+- Do routine, reversible work on your own branch without asking. Wait for a yes before you start a task you were not given, change a decoy or the manifest, run the LLM matcher, or release: those cost money, change results, or cannot be undone.
 
 ## Two agents, one repo
 - Claude Code and Codex may both edit.
